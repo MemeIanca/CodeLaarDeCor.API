@@ -1,0 +1,6 @@
+@CodeLaarDeCor.API_HostAddress = http://localhost:5026
+
+GET {{CodeLaarDeCor.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
